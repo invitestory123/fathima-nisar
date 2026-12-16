@@ -1,0 +1,530 @@
+/* Custom styles for Mohammed Omer Khan & Nisar Fatima wedding invitation */
+
+.inv-section {
+  background-color: #f9f0e0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding: 10px 0 20px;
+  box-sizing: border-box;
+}
+
+.inv-parchment-card {
+  position: relative;
+  width: 100%;
+  max-width: 744px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-sizing: border-box;
+  padding: 68px 40px 72px;
+}
+
+.inv-parchment-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.inv-parchment-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 360px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+/* Formal Invitation Card (Image 7) */
+.inv-bismillah-img {
+  width: 250px;
+  max-width: 80%;
+  height: auto;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.inv-serif-note {
+  font-family: 'NewFonts', Arial, sans-serif;
+  font-weight: 100;
+  font-size: 20px;
+  line-height: 1.4;
+  color: #6a5140;
+  margin: 0;
+}
+
+.inv-couple-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 6px;
+  gap: 4px;
+}
+
+.inv-person-name {
+  font-family: 'Webgency', Arial, sans-serif;
+  font-weight: 800;
+  font-size: 40px;
+  line-height: 1.15;
+  color: #5a0f1b;
+  margin: 0;
+}
+
+.inv-parent-line {
+  font-family: 'NewFonts', Arial, sans-serif;
+  font-weight: 100;
+  font-size: 16px;
+  line-height: 1.35;
+  color: #8c6d3f;
+  margin: 0 0 4px;
+}
+
+.inv-with-word {
+  font-family: 'NewFonts', Arial, sans-serif;
+  font-weight: 300;
+  font-size: 32px;
+  line-height: 1.1;
+  color: #a67d2b;
+  margin: 4px 0;
+}
+
+/* Nikah Heart Date Reveal (Image 8) */
+.inv-reveal-section {
+  background-color: #f9f0e0;
+  width: 100%;
+  padding: 28px 16px 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.inv-reveal-heading {
+  font-family: 'NewFonts', Arial, sans-serif;
+  font-weight: 100;
+  font-size: 25px;
+  line-height: 1.4;
+  color: #6a5140;
+  max-width: 340px;
+  margin: 0 auto 22px;
+}
+
+.inv-heart-btn {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  position: relative;
+  width: 250px;
+  height: 228px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  animation: invHeartFloat 3.2s ease-in-out infinite;
+}
+
+.inv-heart-btn:hover {
+  transform: scale(1.04);
+}
+
+.inv-heart-btn:active {
+  transform: scale(0.97);
+}
+
+.inv-heart-btn.is-revealed {
+  animation: invHeartRevealPop 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes invHeartFloat {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-4px) scale(1.02); }
+}
+
+@keyframes invHeartRevealPop {
+  0% { transform: scale(0.94); }
+  50% { transform: scale(1.07); }
+  100% { transform: scale(1); }
+}
+
+.inv-heart-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 6px 16px rgba(166, 125, 43, 0.18));
+}
+
+.inv-heart-content {
+  position: relative;
+  z-index: 2;
+  padding: 0 34px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.inv-heart-prompt {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  line-height: 1.55;
+  color: #5a0f1b;
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.inv-heart-date {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  animation: invFadeSlideUp 0.55s ease forwards;
+}
+
+.inv-heart-btn.is-revealed .inv-heart-prompt {
+  display: none;
+}
+
+.inv-heart-btn.is-revealed .inv-heart-date {
+  display: flex;
+}
+
+.inv-heart-date-label {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #a67d2b;
+}
+
+.inv-heart-date-main {
+  font-family: 'Ovo', Georgia, serif;
+  font-size: 22px;
+  line-height: 1.25;
+  color: #5a0f1b;
+  font-weight: 400;
+}
+
+@keyframes invFadeSlideUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Venue Sections & Illustrations */
+.inv-venue-block {
+  background-color: #f9f0e0;
+  width: 100%;
+  padding: 28px 0 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.inv-venue-heading {
+  font-family: 'NewFonts', Arial, sans-serif;
+  font-weight: 300;
+  font-size: 41px;
+  line-height: 1.25;
+  color: #a67d2b;
+  margin: 0;
+}
+
+.inv-venue-subdate {
+  font-family: 'NewFonts', Arial, sans-serif;
+  font-weight: 600;
+  font-size: 23px;
+  line-height: 1.35;
+  color: #6c513f;
+  margin: 4px 0 8px;
+}
+
+.inv-venue-decor {
+  width: 96px;
+  height: auto;
+  margin: 8px auto 12px;
+  display: block;
+}
+
+.inv-venue-art-wrap {
+  width: 100%;
+  max-width: 520px;
+  padding: 0 12px;
+  box-sizing: border-box;
+  margin: 4px auto 12px;
+}
+
+.inv-venue-art {
+  width: 100%;
+  height: auto;
+  display: block;
+  mix-blend-mode: multiply;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 10%, #000 90%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 10%, #000 90%, transparent 100%);
+}
+
+/* Location Card wrapper matching rec2487446163 */
+.inv-location-card-section {
+  background-color: #f9f0e0;
+  width: 100%;
+  padding: 36px 0 54px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: visible;
+}
+
+.inv-location-card-stage {
+  position: relative;
+  width: 341px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.inv-location-diamond-bg {
+  position: absolute;
+  width: 341px;
+  height: 341px;
+  opacity: 0.8;
+  transform: rotate(180deg);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.inv-location-ornament-top {
+  position: absolute;
+  top: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 190px;
+  height: auto;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.inv-location-ornament-bottom {
+  position: absolute;
+  bottom: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 190px;
+  height: auto;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.inv-location-card {
+  position: relative;
+  z-index: 1;
+  width: 335px;
+  min-height: 335px;
+  border-radius: 15px;
+  background: #f9f0e0;
+  border: 1px solid #d9c9a8;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px 24px;
+  box-sizing: border-box;
+  font-family: 'Ovo', Georgia, serif;
+  color: #6a5140;
+  box-shadow: 0 4px 14px rgba(166, 125, 43, 0.12);
+}
+
+.inv-loc-label {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 18px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #a67d2b;
+  margin-bottom: 14px;
+}
+
+.inv-loc-name {
+  font-size: 21px;
+  line-height: 1.35;
+  color: #5a0f1b;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.inv-loc-address {
+  font-size: 15px;
+  line-height: 1.55;
+  color: #6a5140;
+  margin-bottom: 22px;
+}
+
+.inv-btn-primary {
+  display: inline-block;
+  padding: 10px 22px;
+  background: #5a0f1b;
+  color: #f6f1e8 !important;
+  text-decoration: none;
+  border-radius: 20px;
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 12px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.inv-btn-secondary {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 22px;
+  background: transparent;
+  color: #a67d2b !important;
+  text-decoration: none;
+  border: 1.5px solid #a67d2b;
+  border-radius: 20px;
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 12px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+@media screen and (max-width: 479px) {
+  .inv-person-name {
+    font-size: 36px;
+  }
+  .inv-parchment-card {
+    padding: 58px 26px 64px;
+  }
+}
+
+/* Hero overrides for longer names & Quran verse */
+#rec2487446043 .tn-elem[data-elem-id="176340401720454780"],
+#rec2487446043 .tn-elem[data-elem-id="176340390975774690"] {
+  display: none !important;
+}
+
+#rec2487446043 .tn-elem[data-elem-id="176340398328864790"] {
+  top: 166px !important;
+}
+
+#rec2487446043 .tn-elem[data-elem-id="176340398328864790"] .tn-atom {
+  font-size: 36px !important;
+  line-height: 1.1 !important;
+}
+
+#rec2487446043 .tn-elem[data-elem-id="1763402147625"] {
+  top: 244px !important;
+}
+
+#rec2487446043 .tn-elem[data-elem-id="1763402147625"] .tn-atom {
+  font-size: 36px !important;
+  line-height: 1.2 !important;
+}
+
+.inv-hero-names {
+  max-width: 310px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.inv-hero-groom,
+.inv-hero-bride {
+  font-family: var(--t-text-font, Arial);
+  font-weight: 800;
+  font-size: 38px;
+  line-height: 1.18;
+  color: #a67d2b;
+}
+
+.inv-hero-amp {
+  font-family: 'NewFonts', Arial, sans-serif;
+  font-weight: 300;
+  font-size: 34px;
+  line-height: 1.05;
+  color: #a07b33;
+  margin: 4px 0;
+}
+
+#rec2487446043 .tn-elem[data-elem-id="1780748008617000003"] {
+  top: 906px !important;
+}
+
+#rec2487446043 .tn-elem[data-elem-id="1780748008617000003"] .tn-atom {
+  font-family: 'NewFonts', serif !important;
+  font-weight: 200 !important;
+  font-size: 36px !important;
+  line-height: 1.5 !important;
+  color: #5a0f1b !important;
+}
+
+#rec2487446043 .tn-elem[data-elem-id="1780748008617000005"] {
+  top: 998px !important;
+}
+
+#rec2487446043 .tn-elem[data-elem-id="1780748008617000005"] .tn-atom {
+  font-size: 20px !important;
+  line-height: 1.45 !important;
+}
+
+/* Venue 1 (rec2487446153) overrides */
+#rec2487446153 .tn-elem[data-elem-id="1772804808869"],
+#rec2487446153 .tn-elem[data-elem-id="1772813480591000001"] {
+  display: none !important;
+}
+
+#rec2487446153 .tn-elem[data-elem-id="1782312310182000001"] {
+  top: 138px !important;
+  width: 460px !important;
+  left: calc(50% - 230px) !important;
+}
+
+@media screen and (max-width: 479px) {
+  #rec2487446153 .tn-elem[data-elem-id="1782312310182000001"] {
+    width: 316px !important;
+    left: calc(50% - 158px) !important;
+    top: 146px !important;
+  }
+}
+
+#rec2487446153 .tn-elem[data-elem-id="1782312310182000001"] .tn-atom__img {
+  mix-blend-mode: multiply;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 10%, #000 90%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 10%, #000 90%, transparent 100%);
+}
+
+/* Blessing card (rec2487446183) overrides */
+#rec2487446183 .tn-elem[data-elem-id="1778524751695000002"],
+#rec2487446183 .tn-elem[data-elem-id="1778524751695000001"],
+#rec2487446183 .tn-elem[data-elem-id="1763405219328"] {
+  display: none !important;
+}
+
+#rec2487446183 .tn-elem[data-elem-id="1772813849329000001"] {
+  top: 175px !important;
+  left: calc(50% - 145px) !important;
+  width: 290px !important;
+}
+
+#rec2487446183 .tn-elem[data-elem-id="1772813849329000001"] .tn-atom {
+  font-size: 22px !important;
+  line-height: 1.48 !important;
+  color: #6c513f !important;
+}
