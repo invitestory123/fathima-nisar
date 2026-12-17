@@ -14,7 +14,7 @@ window.WEDDING_DATA = {
 
   quranVerse: {
     arabic: "وَخَلَقْنَاكُمْ أَزْوَاجًا",
-    translation: 'And "we created you in pairs" Surah An-Naba, verse 8 (Quran 78:8).',
+    translation: 'And "we created you in pairs" (Quran 78:8).',
   },
 
   invitation: {
@@ -23,7 +23,7 @@ window.WEDDING_DATA = {
   },
 
   wedding: {
-    nikahPrompt: "Nikah ceremony In Sha Allah on",
+    nikahPrompt: "Nikah ceremony Inn Shah Allah on",
     nikahTapLabel: "Scratch to reveal the date",
     nikahDateLabel: "10th January, 2027",
     nikahDateISO: "2027-01-10T18:00:00+05:30",
@@ -59,6 +59,6 @@ window.WEDDING_DATA = {
     overlayImage: "./editable/assets/ChatGPT Image Jun 23, 2026, 04_40_29 PM.png",
     sealVideo: "./editable/assets/1782224012851.mp4",
     heroVideo: "./editable/assets/Swans2.mov",
-    audio: "./editable/assets/Einaudi_ Divenire (1) (1).mp3",
+    audio: "./editable/assets/bgm.mp3",
   },
 };

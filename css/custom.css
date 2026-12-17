@@ -244,6 +244,33 @@ html.wei-scroll-locked body {
   pointer-events: none;
 }
 
+.inv-scratch-prompt {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 42px 32px;
+  box-sizing: border-box;
+  pointer-events: none;
+  font-family: 'Cinzel', Georgia, serif;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1.55;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #5a0f1b;
+  text-align: center;
+  transition: opacity 0.35s ease;
+}
+
+.inv-heart-wrap.is-scratching .inv-scratch-prompt,
+.inv-heart-wrap.is-revealed .inv-scratch-prompt {
+  opacity: 0;
+}
+
 /* Venue Sections & Illustrations */
 .inv-venue-block {
   background-color: #f9f0e0;
