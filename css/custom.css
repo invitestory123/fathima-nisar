@@ -1,4 +1,4 @@
-/* Custom styles for Mohammed Omer Khan & Nisar Fatima wedding invitation */
+/* Custom styles for Nisar Fatima & Mohammed Omer Khan wedding invitation */
 
 .inv-section {
   background-color: #f9f0e0;
@@ -23,13 +23,18 @@
   justify-content: center;
   text-align: center;
   box-sizing: border-box;
-  padding: 68px 40px 72px;
+  padding: 62px 24px 66px;
 }
 
+/* Match Tilda's 744px full-bleed parchment geometry so transparent side padding sits outside mobile viewports */
 .inv-parchment-bg {
   position: absolute;
-  inset: 0;
-  width: 100%;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 744px;
+  max-width: none;
   height: 100%;
   object-fit: fill;
   pointer-events: none;
@@ -39,18 +44,19 @@
 .inv-parchment-inner {
   position: relative;
   z-index: 1;
-  max-width: 360px;
+  max-width: 330px;
   width: 100%;
+  margin: 0 auto;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 14px;
+  gap: 13px;
 }
 
-/* Formal Invitation Card (Image 7) */
+/* Formal Invitation Card */
 .inv-bismillah-img {
-  width: 250px;
-  max-width: 80%;
+  width: 240px;
+  max-width: 78%;
   height: auto;
   display: block;
   margin-bottom: 4px;
@@ -59,8 +65,8 @@
 .inv-serif-note {
   font-family: 'NewFonts', Arial, sans-serif;
   font-weight: 100;
-  font-size: 20px;
-  line-height: 1.4;
+  font-size: 18px;
+  line-height: 1.45;
   color: #6a5140;
   margin: 0;
 }
@@ -71,13 +77,15 @@
   align-items: center;
   margin-top: 6px;
   gap: 4px;
+  width: 100%;
 }
 
 .inv-person-name {
   font-family: 'Webgency', Arial, sans-serif;
   font-weight: 800;
-  font-size: 40px;
-  line-height: 1.15;
+  font-size: 35px;
+  line-height: 1.2;
+  word-spacing: 0.2em;
   color: #5a0f1b;
   margin: 0;
 }
@@ -85,8 +93,8 @@
 .inv-parent-line {
   font-family: 'NewFonts', Arial, sans-serif;
   font-weight: 100;
-  font-size: 16px;
-  line-height: 1.35;
+  font-size: 15px;
+  line-height: 1.38;
   color: #8c6d3f;
   margin: 0 0 4px;
 }
@@ -94,13 +102,13 @@
 .inv-with-word {
   font-family: 'NewFonts', Arial, sans-serif;
   font-weight: 300;
-  font-size: 32px;
+  font-size: 30px;
   line-height: 1.1;
   color: #a67d2b;
   margin: 4px 0;
 }
 
-/* Nikah Heart Date Reveal (Image 8) */
+/* Nikah Heart Scratch-to-Reveal */
 .inv-reveal-section {
   background-color: #f9f0e0;
   width: 100%;
@@ -115,49 +123,38 @@
 .inv-reveal-heading {
   font-family: 'NewFonts', Arial, sans-serif;
   font-weight: 100;
-  font-size: 25px;
+  font-size: 24px;
   line-height: 1.4;
   color: #6a5140;
   max-width: 340px;
   margin: 0 auto 22px;
 }
 
-.inv-heart-btn {
-  background: transparent;
-  border: none;
-  padding: 0;
-  cursor: pointer;
+.inv-heart-wrap {
   position: relative;
-  width: 250px;
-  height: 228px;
+  width: 280px;
+  height: 254px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  user-select: none;
+  -webkit-user-select: none;
   -webkit-tap-highlight-color: transparent;
-  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
   animation: invHeartFloat 3.2s ease-in-out infinite;
 }
 
-.inv-heart-btn:hover {
-  transform: scale(1.04);
-}
-
-.inv-heart-btn:active {
-  transform: scale(0.97);
-}
-
-.inv-heart-btn.is-revealed {
+.inv-heart-wrap.is-revealed {
   animation: invHeartRevealPop 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
 @keyframes invHeartFloat {
   0%, 100% { transform: translateY(0) scale(1); }
-  50% { transform: translateY(-4px) scale(1.02); }
+  50% { transform: translateY(-4px) scale(1.015); }
 }
 
 @keyframes invHeartRevealPop {
-  0% { transform: scale(0.94); }
-  50% { transform: scale(1.07); }
+  0% { transform: scale(0.95); }
+  50% { transform: scale(1.06); }
   100% { transform: scale(1); }
 }
 
@@ -167,64 +164,65 @@
   width: 100%;
   height: 100%;
   filter: drop-shadow(0 6px 16px rgba(166, 125, 43, 0.18));
+  pointer-events: none;
 }
 
 .inv-heart-content {
   position: relative;
-  z-index: 2;
-  padding: 0 34px 16px;
+  z-index: 1;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 46px 34px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-}
-
-.inv-heart-prompt {
-  font-family: 'Cinzel', Georgia, serif;
-  font-size: 13px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  line-height: 1.55;
-  color: #5a0f1b;
-  transition: opacity 0.35s ease, transform 0.35s ease;
+  pointer-events: none;
 }
 
 .inv-heart-date {
-  display: none;
+  display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 6px;
-  animation: invFadeSlideUp 0.55s ease forwards;
-}
-
-.inv-heart-btn.is-revealed .inv-heart-prompt {
-  display: none;
-}
-
-.inv-heart-btn.is-revealed .inv-heart-date {
-  display: flex;
+  gap: 5px;
 }
 
 .inv-heart-date-label {
   font-family: 'Cinzel', Georgia, serif;
-  font-size: 10px;
-  letter-spacing: 0.2em;
+  font-size: 9.5px;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   color: #a67d2b;
 }
 
 .inv-heart-date-main {
   font-family: 'Ovo', Georgia, serif;
-  font-size: 22px;
+  font-size: 18.5px;
   line-height: 1.25;
   color: #5a0f1b;
   font-weight: 400;
+  white-space: nowrap;
 }
 
-@keyframes invFadeSlideUp {
-  from { opacity: 0; transform: translateY(8px); }
-  to { opacity: 1; transform: translateY(0); }
+.inv-scratch-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  cursor: grab;
+  touch-action: none;
+  transition: opacity 0.5s ease;
+}
+
+.inv-scratch-canvas:active {
+  cursor: grabbing;
+}
+
+.inv-heart-wrap.is-revealed .inv-scratch-canvas {
+  opacity: 0;
+  pointer-events: none;
 }
 
 /* Venue Sections & Illustrations */
@@ -406,15 +404,6 @@
   text-transform: uppercase;
 }
 
-@media screen and (max-width: 479px) {
-  .inv-person-name {
-    font-size: 36px;
-  }
-  .inv-parchment-card {
-    padding: 58px 26px 64px;
-  }
-}
-
 /* Hero overrides for longer names & Quran verse */
 #rec2487446043 .tn-elem[data-elem-id="176340401720454780"],
 #rec2487446043 .tn-elem[data-elem-id="176340390975774690"] {
@@ -422,11 +411,11 @@
 }
 
 #rec2487446043 .tn-elem[data-elem-id="176340398328864790"] {
-  top: 166px !important;
+  top: 168px !important;
 }
 
 #rec2487446043 .tn-elem[data-elem-id="176340398328864790"] .tn-atom {
-  font-size: 36px !important;
+  font-size: 34px !important;
   line-height: 1.1 !important;
 }
 
@@ -435,7 +424,7 @@
 }
 
 #rec2487446043 .tn-elem[data-elem-id="1763402147625"] .tn-atom {
-  font-size: 36px !important;
+  font-size: 32px !important;
   line-height: 1.2 !important;
 }
 
@@ -443,45 +432,48 @@
   max-width: 310px;
   margin: 0 auto;
   text-align: center;
+  padding: 0 10px;
+  box-sizing: border-box;
 }
 
 .inv-hero-groom,
 .inv-hero-bride {
   font-family: var(--t-text-font, Arial);
   font-weight: 800;
-  font-size: 38px;
-  line-height: 1.18;
+  font-size: 32px;
+  line-height: 1.2;
+  word-spacing: 0.22em;
   color: #a67d2b;
 }
 
 .inv-hero-amp {
   font-family: 'NewFonts', Arial, sans-serif;
   font-weight: 300;
-  font-size: 34px;
+  font-size: 32px;
   line-height: 1.05;
   color: #a07b33;
   margin: 4px 0;
 }
 
 #rec2487446043 .tn-elem[data-elem-id="1780748008617000003"] {
-  top: 906px !important;
+  top: 865px !important;
 }
 
 #rec2487446043 .tn-elem[data-elem-id="1780748008617000003"] .tn-atom {
   font-family: 'NewFonts', serif !important;
   font-weight: 200 !important;
-  font-size: 36px !important;
+  font-size: 38px !important;
   line-height: 1.5 !important;
   color: #5a0f1b !important;
 }
 
 #rec2487446043 .tn-elem[data-elem-id="1780748008617000005"] {
-  top: 998px !important;
+  top: 968px !important;
 }
 
 #rec2487446043 .tn-elem[data-elem-id="1780748008617000005"] .tn-atom {
   font-size: 20px !important;
-  line-height: 1.45 !important;
+  line-height: 1.48 !important;
 }
 
 /* Venue 1 (rec2487446153) overrides */
@@ -502,6 +494,15 @@
     left: calc(50% - 158px) !important;
     top: 146px !important;
   }
+  .inv-person-name {
+    font-size: 31px;
+  }
+  .inv-parchment-inner {
+    max-width: 300px;
+  }
+  .inv-serif-note {
+    font-size: 17px;
+  }
 }
 
 #rec2487446153 .tn-elem[data-elem-id="1782312310182000001"] .tn-atom__img {
@@ -518,13 +519,13 @@
 }
 
 #rec2487446183 .tn-elem[data-elem-id="1772813849329000001"] {
-  top: 175px !important;
+  top: 172px !important;
   left: calc(50% - 145px) !important;
   width: 290px !important;
 }
 
 #rec2487446183 .tn-elem[data-elem-id="1772813849329000001"] .tn-atom {
-  font-size: 22px !important;
+  font-size: 21px !important;
   line-height: 1.48 !important;
   color: #6c513f !important;
 }

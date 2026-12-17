@@ -6,9 +6,9 @@
 window.WEDDING_DATA = {
   couple: {
     groom: "Mohammed Omer Khan",
-    groomParents: "son of Mohammed Firasat Ali Khan",
+    groomParents: "S/o. Mrs. & Mr. Mohammed Firasat Ali Khan",
     bride: "Nisar Fatima",
-    brideParents: "daughter of Mohammed Abdul Gaffar",
+    brideParents: "D/o. Mrs. & Mr. Mohammed Abdul Gaffar",
     heroTitle: "Wedding Invitation",
   },
 
@@ -24,7 +24,7 @@ window.WEDDING_DATA = {
 
   wedding: {
     nikahPrompt: "Nikah ceremony In Sha Allah on",
-    nikahTapLabel: "Tap to reveal the date",
+    nikahTapLabel: "Scratch to reveal the date",
     nikahDateLabel: "10th January, 2027",
     nikahDateISO: "2027-01-10T18:00:00+05:30",
     receptionDateLabel: "13th January, 2027",
@@ -52,7 +52,7 @@ window.WEDDING_DATA = {
   },
 
   details: {
-    blessingQuote: '"As we start this next chapter, your blessings \uD83E\uDD32\uD83C\uDFFB are the greatest gift we could receive."',
+    blessingQuote: '"As we start this next chapter, your presence and blessings \uD83E\uDD32 are the greatest gift we could receive."',
   },
 
   media: {
