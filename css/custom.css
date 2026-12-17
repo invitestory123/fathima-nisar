@@ -1,5 +1,22 @@
 /* Custom styles for Nisar Fatima & Mohammed Omer Khan wedding invitation */
 
+html, body {
+  background-color: #f9f0e0;
+  overflow-x: hidden;
+  max-width: 100%;
+  -webkit-overflow-scrolling: touch;
+}
+
+#allrecords {
+  overflow-x: hidden;
+}
+
+html.wei-scroll-locked,
+html.wei-scroll-locked body {
+  overflow: hidden !important;
+  height: 100%;
+}
+
 .inv-section {
   background-color: #f9f0e0;
   width: 100%;
@@ -132,8 +149,8 @@
 
 .inv-heart-wrap {
   position: relative;
-  width: 280px;
-  height: 254px;
+  width: 260px;
+  height: 238px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -172,7 +189,7 @@
   z-index: 1;
   width: 100%;
   box-sizing: border-box;
-  padding: 8px 46px 34px;
+  padding: 8px 42px 32px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -190,15 +207,15 @@
 
 .inv-heart-date-label {
   font-family: 'Cinzel', Georgia, serif;
-  font-size: 9.5px;
-  letter-spacing: 0.18em;
+  font-size: 9px;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   color: #a67d2b;
 }
 
 .inv-heart-date-main {
   font-family: 'Ovo', Georgia, serif;
-  font-size: 18.5px;
+  font-size: 17px;
   line-height: 1.25;
   color: #5a0f1b;
   font-weight: 400;
@@ -212,7 +229,9 @@
   height: 100%;
   z-index: 2;
   cursor: grab;
-  touch-action: none;
+  touch-action: pan-y;
+  -webkit-clip-path: polygon(50% 94%, 25% 76%, 10% 54%, 7% 32%, 14% 14%, 31% 6%, 45% 12%, 50% 18%, 55% 12%, 69% 6%, 86% 14%, 93% 32%, 90% 54%, 75% 76%);
+  clip-path: polygon(50% 94%, 25% 76%, 10% 54%, 7% 32%, 14% 14%, 31% 6%, 45% 12%, 50% 18%, 55% 12%, 69% 6%, 86% 14%, 93% 32%, 90% 54%, 75% 76%);
   transition: opacity 0.5s ease;
 }
 
