@@ -18,7 +18,7 @@ window.WEDDING_DATA = {
   },
 
   invitation: {
-    bismillahEnglish: "In the name of Allah the most beneficent and most merciful",
+    bismillahEnglish: "In the name of Allah, the most beneficiant, the most merciful",
     inviteLine: "We together with our families invite you to our wedding",
   },
 

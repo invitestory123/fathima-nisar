@@ -241,7 +241,7 @@ Your browser does not support the video tag.
     <img class="inv-parchment-bg" src="external/media.invitestory.in/wax-seal-royale/images/cdn/623915249_2629494717_3.png" alt="" />
     <div class="inv-parchment-inner">
       <img class="inv-bismillah-img" src="images/cdn/noroot_8.png" alt="Bismillah" />
-      <p class="inv-serif-note" data-inv="bismillah-en">In the name of Allah the most beneficent and most merciful</p>
+      <p class="inv-serif-note" data-inv="bismillah-en">In the name of Allah, the most beneficiant, the most merciful</p>
       <p class="inv-serif-note" data-inv="invite-line">We together with our families invite you to our wedding</p>
       <div class="inv-couple-block">
         <p class="inv-person-name" data-inv="groom">Mohammed Omer Khan</p>
@@ -531,6 +531,13 @@ window.tildastatcookie='no';setTimeout(function(){(function(d,w,k,o,g) {var n=d.
       if (fgp && W.couple.groomParents) fgp.textContent = W.couple.groomParents;
       if (fb && W.couple.bride) fb.textContent = W.couple.bride;
       if (fbp && W.couple.brideParents) fbp.textContent = W.couple.brideParents;
+    }
+
+    if (W.invitation) {
+      var ben = document.querySelector('[data-inv="bismillah-en"]');
+      var iln = document.querySelector('[data-inv="invite-line"]');
+      if (ben && W.invitation.bismillahEnglish) ben.textContent = W.invitation.bismillahEnglish;
+      if (iln && W.invitation.inviteLine) iln.textContent = W.invitation.inviteLine;
     }
 
     if (W.quranVerse) {
